@@ -112,5 +112,5 @@ For questions, feedback, or collaborations, reach out to the repository maintain
 ---
 
 ## License
-This is just for fun.
+This repository is released under the MIT License.
 
