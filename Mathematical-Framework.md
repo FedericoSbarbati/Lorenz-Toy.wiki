@@ -21,7 +21,7 @@ where:
 ### Observables with Measurement Noise
 
 We define two observables:
-1. **$y_1$ : A noisy scalar observable based on $z_2 \):**
+1. **$y_1$ : A noisy scalar observable based on $z_2$:**
 
 $$
 \begin{equation}
@@ -29,7 +29,7 @@ $$
 \end{equation}
 $$
 
-2. **$y_2$ : A multidimensional observable based on $[z_1, z_3] \):**
+2. **$y_2$ : A multidimensional observable based on $[z_1, z_3]$:**
 
 $$
 \begin{equation}
@@ -69,9 +69,9 @@ We train a VAE to:
 
 ### Workflow
 1. Simulate the **stochastic Lorenz system** with noise.
-2. Construct observables $y_1$ and $y_2$.
-3. Apply **Delay Coordinate Embedding** to $y_1$.
-4. Train a **VAE** to approximate $y_2 $using the embedded $y_1$.
+2. Construct observables $y_1$ and $y_2$ .
+3. Apply **Delay Coordinate Embedding** to $y_1$ .
+4. Train a **VAE** to approximate $y_2$ using the embedded $y_1$ .
 5. Evaluate the reconstruction performance using:
    - $R^2$: Coefficient of determination,
    - MSE: Mean Squared Error,
