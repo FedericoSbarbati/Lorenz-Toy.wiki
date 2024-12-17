@@ -1,12 +1,10 @@
-## **Network Framework**
-
-### **Encoder and Decoder Training Workflow**
+## **Encoder and Decoder Training Workflow**
 
 The workflow is structured into two main stages:
 
 ---
 
-#### **1. Training the Encoder**
+### **1. Training the Encoder**
 
 The first step focuses on training an **encoder** to extract the essential features of $y_1$ by reconstructing it using a dummy decoder. The goal is to capture the most relevant latent dynamics of $y_1$, providing a **latent representation** that encodes meaningful information about the system.
 
@@ -34,7 +32,7 @@ By minimizing the reconstruction error (e.g., MSE), the encoder learns a robust 
 
 ---
 
-#### **2. Training the Specialized Decoder**
+### **2. Training the Specialized Decoder**
 
 Once the encoder is trained, the next step is to **freeze the encoder parameters** and train a specialized decoder to reconstruct $y_2$. The frozen encoder ensures that the latent space remains fixed and continues to represent the essential dynamics extracted from $y_1$.
 
@@ -62,7 +60,7 @@ This two-stage approach ensures that the decoder benefits from a latent represen
 
 ---
 
-### **Equations Overview**
+#### **Equations Overview**
 
 - **Latent space mapping**:
 
@@ -90,7 +88,7 @@ $$
 
 ---
 
-### **Key Benefits**
+#### **Key Benefits**
 
 - **Modularity**: The encoder and decoder are trained separately, allowing for flexibility in architecture and optimization.
 - **Feature Extraction**: The encoder learns a meaningful latent representation of $y_1$ that generalizes to the reconstruction of $y_2$.
