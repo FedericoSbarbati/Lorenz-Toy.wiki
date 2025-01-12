@@ -16,13 +16,13 @@ $$
 \end{equation}
 $$
 
-  where $\tilde{y}_1 = [y_1(t), y_1(t+\tau), \dots, y_1(t + (m-1)\tau)]$ is the **Delay Coordinate Embedding** of $y_1$.
+  where $\tilde{y}_1 = [y_1(t), y_1(t+\tau), \dots, y_1(t + (d-1)\tau)]$ is the **Delay Coordinate Embedding** of $y_1$.
 
 - The **dummy decoder** reconstructs $\tilde{y}_1$ from $z$ to ensure the latent space preserves the essential features of $y_1$:
 
 $$
 \begin{equation}
-  \hat{y}_1 = \text{Decoder}(z),
+  \hat{y}_1 = \text{Dummy Decoder}(z),
 \end{equation}
 $$
 
@@ -74,7 +74,7 @@ $$
 
 $$
 \begin{equation}
-  \hat{y}_1 = \text{Decoder}(z).
+  \hat{y}_1 = \text{Dummy Decoder}(z).
 \end{equation}
 $$
 
